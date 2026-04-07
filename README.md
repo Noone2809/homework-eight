@@ -35,4 +35,4 @@ This is my homework project for N215, a single-page website for "Studio 58", a f
 
 ## Project Link
 
-[Link to project]()
+[https://in-info-web4.luddy.indianapolis.iu.edu/~ccucuiet/N215/homework-eight/]()
